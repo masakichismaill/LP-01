@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Work</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><a href="#">My Work</a></h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div>
+            <img src="img/mainvisual.jpg" alt="メインヴィジュアル">
+        </div>
+        <section id="about">
+            <h2>About</h2>
+            <div class="about-inner">
+                <ul class="about-list">
+                    <li>名前: 山田 太郎</li>
+                    <li>生年月日: 1995.01.01</li>
+                    <li>住所: 東京都</li>
+                    <li>職業: Webエンジニア</li>
+                </ul>
+                <p class="about-text">
+                    Web制作を中心に活動しています。シンプルで見やすいデザインと、スマートフォンでも使いやすいサイト制作を心がけています。
+                </p>
+            </div>
+        </section>
+        <section id="work">
+            <h2>Work</h2>
+            <ul>
+                <li>
+                    <img src="img/work1.jpg" alt="制作実績1">
+                </li>
+                <li>
+                    <img src="img/work2.jpg" alt="制作実績2">
+                </li>
+                <li>
+                    <img src="img/work3.jpg" alt="制作実績3">
+                </li>
+                <li>
+                    <img src="img/work4.jpg" alt="制作実績4">
+                </li>
+                <li>
+                    <img src="img/work5.jpg" alt="制作実績5">
+                </li>
+                <li>
+                    <img src="img/work6.jpg" alt="制作実績6">
+                </li>
+            </ul>
+        </section>
+        <section id="news">
+            <h2>News</h2>
+            <dl class="news-list">
+                <div class="news-item">
+                    <dt>2026.01.01</dt>
+                    <dd>サイトをリニューアルしました。</dd>
+                </div>
+                <div class="news-item">
+                    <dt>2025.12.01</dt>
+                    <dd>制作実績(works)を追加しました。</dd>
+                </div>
+                <div class="news-item">
+                    <dt>2025.11.01</dt>
+                    <dd>お問い合わせフォームを設置しました。</dd>
+                </div>
+            </dl>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form class="contact-form">
+                <div class="form-item">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div class="form-item">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-item">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" rows="5"></textarea>
+                </div>
+                <div class="form-item">
+                    <button type="submit">Send</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <small>&copy; 2026 My Work</small>
+    </footer>
+</body>
+</html>
